@@ -1,0 +1,20 @@
+{
+  "name": "welcome-party-2026",
+  "private": true,
+  "version": "1.1.0-rc.1",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:all": "node scripts/dev-all.mjs",
+    "dev:server": "npm run dev -w @party/server",
+    "dev:student": "npm run dev -w @party/student",
+    "dev:screen": "npm run dev -w @party/screen",
+    "dev:admin": "npm run dev -w @party/admin",
+    "build": "npm run build -w @party/student && npm run build -w @party/screen && npm run build -w @party/admin",
+    "test": "node --test apps/server/test/*.test.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

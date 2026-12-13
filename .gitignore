@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+
+# V3 本地活动数据和 SQLite 临时文件
+data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm

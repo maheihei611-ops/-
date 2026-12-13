@@ -1,0 +1,25 @@
+[Unit]
+Description=Welcome Party 2026 API (single instance)
+After=network.target
+
+[Service]
+Type=simple
+User=party
+Group=party
+WorkingDirectory=/opt/welcome-party/current
+EnvironmentFile=/etc/welcome-party/party.env
+ExecStart=/usr/bin/node apps/server/src/index.js
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/welcome-party
+UMask=0077
+StandardOutput=journal
+StandardError=journal
+LimitNOFILE=65535
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,52 @@
+# 首次申请证书前可使用该 HTTP 配置；获得证书后必须执行 Certbot HTTPS + redirect。
+# 将 party.example.com 替换为实际域名后，存放 /etc/nginx/sites-available/welcome-party
+server {
+    listen 80;
+    server_name party.example.com;
+    client_max_body_size 32k;
+
+    location = / { return 302 /app/; }
+    location = /app { return 302 /app/; }
+    location = /screen { return 302 /screen/; }
+    location = /admin { return 302 /admin/; }
+
+    location /app/ {
+        alias /opt/welcome-party/current/apps/student-h5/dist/;
+        try_files $uri $uri/ /app/index.html;
+        add_header Cache-Control "no-store" always;
+    }
+    location /screen/ {
+        alias /opt/welcome-party/current/apps/big-screen/dist/;
+        try_files $uri $uri/ /screen/index.html;
+        add_header Cache-Control "no-store" always;
+    }
+    location /admin/ {
+        alias /opt/welcome-party/current/apps/admin-web/dist/;
+        try_files $uri $uri/ /admin/index.html;
+        add_header Cache-Control "no-store" always;
+    }
+    location /api/ {
+        proxy_pass http://127.0.0.1:3001;
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_read_timeout 75s;
+        proxy_connect_timeout 5s;
+        add_header Cache-Control "no-store" always;
+    }
+    location /socket.io/ {
+        proxy_pass http://127.0.0.1:3001;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_read_timeout 75s;
+        proxy_send_timeout 75s;
+        proxy_buffering off;
+    }
+}

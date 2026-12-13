@@ -1,0 +1,93 @@
+*{box-sizing:border-box}html,body,#app{padding:0;margin:0;min-height:100%;font-family:Inter,'PingFang SC','Microsoft YaHei',sans-serif}body{background:#080b1d;color:#f8f7ff}button,input,textarea{font:inherit}button{cursor:pointer}button:disabled{opacity:.45;cursor:not-allowed}.phone-shell{position:relative;isolation:isolate;max-width:480px;min-height:100vh;margin:auto;overflow:hidden;padding:0 18px 110px;background:#0a0d22}.background-glow{position:absolute;z-index:-1;filter:blur(80px);pointer-events:none;border-radius:50%;opacity:.5}.glow-a{width:270px;height:290px;top:-130px;right:-90px;background:#6733be}.glow-b{width:220px;height:260px;top:410px;left:-160px;background:#125ca6}.header{height:76px;display:flex;align-items:center;gap:10px;border-bottom:1px solid #ffffff15}.brand-mark{width:38px;height:38px;border-radius:13px;background:linear-gradient(135deg,#864eff,#38a3ef);display:grid;place-items:center;font-size:22px;box-shadow:0 5px 25px #784bff55}.header strong{display:block;font-size:17px;letter-spacing:1.5px}.eyebrow{color:#a99dfb;letter-spacing:2px;font-size:10px;font-weight:750}.live-tag{margin-left:auto;border:1px solid #3b567e;border-radius:30px;color:#a5dfff;font-size:10px;padding:7px 9px;letter-spacing:1px}.live-tag i{display:inline-block;background:#27e9b1;border-radius:50%;width:6px;height:6px;margin-right:4px;box-shadow:0 0 10px #27e9b1}.demo-ribbon{margin:13px 0 4px;padding:8px 9px;font-size:11px;border-radius:8px;color:#c6d1f3;background:#465c8a36;border:1px solid #748ec442;text-align:center}.glass{background:linear-gradient(125deg,#1d2245e8,#161936e8);border:1px solid #52598575;border-radius:17px;box-shadow:0 12px 30px #03071345}.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 85% 45%,#784ecb99,transparent 48%),linear-gradient(135deg,#242363,#111739 65%,#0a1a35);border:1px solid #8872d377;border-radius:22px;box-shadow:0 18px 36px #0b0b2833}.intro{margin-top:22px;padding:37px 23px 75px}.hero-badge{display:inline-block;border:1px solid #ffffff50;border-radius:30px;padding:8px 12px;font-size:10px;color:#eee5ff;background:#ffffff10;letter-spacing:1px}.hero h1{font-size:31px;line-height:1.55;margin:23px 0}.hero em{font-style:normal;background:linear-gradient(90deg,#ffc4ed,#9ce8ff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{font-size:12px;color:#c6c8ef;position:relative;z-index:1}.hero-orb{width:185px;height:185px;display:grid;place-items:center;font-size:76px;color:#e7d4ff;position:absolute;bottom:-72px;right:-20px;border-radius:50%;border:2px solid #cf9ef960;transform:rotate(-17deg);background:radial-gradient(circle,#8e60e5bd,#522c8950 50%,transparent 73%);box-shadow:0 0 65px #a362ef69, inset 0 0 30px #fbc5ff5c}.login-box{margin-top:17px;padding:22px}.login-box h2,.quiz-box h2{margin:0 0 8px;font-size:21px}.muted,.login-box .muted{color:#a5aacb;font-size:12px;line-height:1.7}.login-box label,.compose label{display:block;margin:16px 0 8px;font-size:12px;color:#cdd3ef}.login-box input,.compose textarea{outline:none;display:block;border:1px solid #666b9d88;background:#080e2c88;color:#fff;border-radius:10px;width:100%;padding:13px}.login-box input:focus,.compose textarea:focus{border-color:#af8cf9}.primary{background:linear-gradient(100deg,#8263f1,#4b92ec);color:#fff;border:0;border-radius:11px;padding:12px 16px;font-weight:800;box-shadow:0 6px 22px #6761ee4c}.wide{width:100%;margin-top:20px}.tip{color:#8992bd;font-size:11px;line-height:1.7}.hello{display:flex;align-items:center;justify-content:space-between;margin:24px 0 17px}.hello h1{font-size:23px;margin:7px 0}.hello h1 span{color:#bba3ff}.hello p,.page-head p{font-size:12px;color:#aab2d7}.avatar{width:50px;height:50px;display:grid;place-items:center;font-size:28px;background:linear-gradient(145deg,#7b4fea,#4c70cf);border-radius:50%;border:2px solid #cfb6ff}.event-hero{min-height:210px;padding:22px}.event-hero h2{font-size:26px;line-height:1.5;margin:12px 0 6px}.hero-orb.small{width:150px;height:150px;bottom:-50px;right:-40px;font-size:64px}.checkin-card{display:flex;align-items:center;padding:15px;gap:12px;margin-top:14px}.checkin-icon{width:45px;height:45px;flex-shrink:0;border-radius:13px;background:#6c49d73d;display:grid;place-items:center;color:#c7adff;font-size:23px}.grow{flex:1;min-width:0}.checkin-card b{font-size:14px}.checkin-card p{margin:4px 0 0}.mini{border:1px solid #8072f4;background:#7065df33;color:#e6dcff;border-radius:10px;padding:10px 12px;font-size:12px;white-space:nowrap;font-weight:750}.section-title{display:flex;align-items:center;justify-content:space-between;margin:27px 0 14px}.section-title h3{font-size:16px;margin:0}.section-title span{font-size:10px;letter-spacing:1px;color:#8e8cb7}.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.feature{min-height:148px;text-align:left;position:relative;padding:16px;display:flex;flex-direction:column;gap:7px;color:#fff}.feature b{font-size:15px}.feature small{font-size:11px;color:#abb3d5}.feature-icon{font-size:25px;width:43px;height:43px;border-radius:13px;display:grid;place-items:center;margin-bottom:5px}.pink{background:#ec5ab033;color:#ff91d9}.blue{background:#3d97ed33;color:#8bd5ff}.purple{background:#915cef33;color:#cbb1ff}.gold{background:#efb65633;color:#fadd95}.arrow{position:absolute;right:15px;top:18px;color:#959ecb}.stat-strip{display:flex;justify-content:space-around;margin-top:16px;padding:18px}.stat-strip div{text-align:center;display:flex;flex-direction:column;gap:5px}.stat-strip b{font-size:21px;color:#e9e3ff}.stat-strip small{font-size:11px;color:#98a4c7}.page-head{margin:28px 0 22px}.page-head h1{font-size:26px;margin:11px 0 6px}.compose{padding:18px}.compose label{margin:0 0 12px;font-size:15px;font-weight:750;color:#fff}.compose textarea{min-height:98px;resize:vertical}.compose-footer{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px}.compose-footer span{font-size:10px;color:#8f9bc0}.messages,.program-list{display:grid;gap:12px}.message{padding:15px;display:flex;gap:12px}.bubble-avatar{border-radius:50%;background:#633dad75;width:35px;height:35px;display:grid;place-items:center;color:#d7c2ff;flex-shrink:0}.message small{color:#a3a6dc}.message p{margin:8px 0 0;font-size:14px;line-height:1.6}.empty{padding:27px;text-align:center;font-size:12px;color:#8897c4}.info-line{display:flex;align-items:center;gap:14px;padding:16px;margin-bottom:15px}.info-line>span{color:#80d9fd;font-size:26px}.info-line b,.info-line small{display:block}.info-line small{margin-top:4px;font-size:11px;color:#9fa8c8}.program{display:flex;align-items:center;gap:12px;padding:13px}.program-thumb{width:64px;height:70px;display:grid;place-items:center;border-radius:10px;font-size:28px;background:linear-gradient(130deg,#a954bf,#473c91)}.thumb-1{background:linear-gradient(130deg,#2e87bd,#443b97)}.thumb-2{background:linear-gradient(130deg,#cf7194,#5748b0)}.thumb-3{background:linear-gradient(130deg,#aa8044,#7146a5)}.program small{font-size:10px;color:#a6b1d2}.program h3{margin:6px 0;font-size:15px}.votes{font-size:11px;color:#c4a1ff}.quiz-box{padding:20px;min-height:260px}.chip{display:inline-block;padding:6px 12px;border:1px solid #7378bb8c;background:#7c7db127;border-radius:20px;color:#c5c1fa;font-size:11px}.quiz-box h2{font-size:20px;line-height:1.6;margin-top:18px}.quiz-options{display:grid;gap:10px;margin-top:20px}.option{color:#f3f2ff;background:#181e43;border:1px solid #454a81;border-radius:11px;text-align:left;padding:11px}.option span{font-weight:800;color:#c1adff;margin-right:12px}.success{color:#61e3c4;font-size:12px}.empty-inner{height:170px;display:grid;place-content:center;text-align:center;font-size:48px;color:#a697e6}.empty-inner p{font-size:13px;color:#a0a7cd}.leaderboard{padding:8px 17px}.rank{display:flex;align-items:center;gap:14px;padding:15px 2px;border-bottom:1px solid #ffffff16;font-size:13px}.rank:last-child{border:0}.rank-num{color:#bea5ff}.rank strong{margin-left:auto;color:#80d2ff}.rank strong small{font-size:9px}.profile{padding:25px;text-align:center}.profile-avatar{width:76px;height:76px;margin:0 auto;border:2px solid #b5a2ff;border-radius:50%;background:linear-gradient(120deg,#6c48da,#2a67b7);display:grid;place-items:center;font-size:40px}.profile h2{margin:12px 0 3px}.profile p{font-size:12px;color:#a4aecf}.prize-card{text-align:center;padding:27px;margin-top:16px}.prize-icon{font-size:36px}.prize-card h3{margin:12px 0 7px}.prize-card p{font-size:12px;line-height:1.8;color:#a9b2d4}.prize-card .chip{word-break:break-all}.logout{border:1px solid #545981;color:#aab6d9;background:transparent;width:100%;padding:12px;margin-top:18px;border-radius:10px}.bottom-nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(100%,480px);height:76px;background:#12152df5;backdrop-filter:blur(20px);border-top:1px solid #7872a04f;display:flex;align-items:center;justify-content:space-around;z-index:10;padding-bottom:env(safe-area-inset-bottom)}.bottom-nav button{border:0;background:transparent;color:#818bae;display:grid;justify-items:center;gap:4px;padding:8px 3px;min-width:53px}.bottom-nav button span{font-size:22px}.bottom-nav button small{font-size:10px}.bottom-nav button.active{color:#cba5ff}.toast{position:fixed;left:50%;top:84px;transform:translateX(-50%);z-index:30;max-width:min(90vw,400px);width:max-content;padding:12px 16px;border-radius:12px;color:#fff;background:#40396a;box-shadow:0 10px 35px #030211b0;font-size:12px;text-align:center}
+
+.checkin-code-input{width:100%;max-width:210px;margin-top:8px;border:1px solid #7870b3;border-radius:9px;padding:9px;background:#101638;color:#fff;font-size:13px}
+
+/* V4 · 智慧蓝调未来校园主题 */
+body{background:#dcecff;color:#162d63}
+.phone-shell{background:linear-gradient(180deg,#12398d 0%,#e6f3ff 350px,#edf6ff 100%);color:#17356b}
+.header{border-bottom-color:#ffffff39;color:#fff}.header strong{font-size:15px;letter-spacing:0}.header .eyebrow{color:#a5e8ff}.brand-mark{background:linear-gradient(135deg,#83e2ff,#3884f7);color:#0d348b;box-shadow:0 5px 25px #65c7ff66}
+.live-tag{color:#c0efff;border-color:#8edfff55}
+.background-glow{opacity:.2}.glow-a{background:#58b9ff}.glow-b{background:#5aa3ee}
+.demo-ribbon{background:#e8f6ffec;color:#426894;border:1px solid #a7c8e9}
+.hero{background:linear-gradient(180deg,#082d7a78 0%,#2370c754 48%,#468dd544 100%),url('/campus-scene.webp') center/cover;border:1px solid #bde7ffb8;box-shadow:0 18px 38px #235ca73b}
+.intro{min-height:260px;padding:34px 20px 66px}.hero h1{font-size:25px;line-height:1.65;color:#fff;text-shadow:0 2px 16px #003e90;position:relative;z-index:1}
+.hero em{color:#fff0d8;background:none;-webkit-background-clip:initial;background-clip:initial}
+.hero p{color:#f5faff;text-shadow:0 1px 6px #164a92;font-weight:600}
+.hero-badge{color:#fff;background:#2359a38c;border-color:#c5f0ff9c;letter-spacing:1px}
+.glass{background:linear-gradient(145deg,#ffffffef,#edf7ffec);border:1px solid #c6e1fa;box-shadow:0 8px 25px #367bc220}
+.login-box h2,.page-head h1,.section-title h3,.feature b,.compose label,.program h3,.checkin-card b{color:#173c80}
+.muted,.login-box .muted,.hello p,.page-head p,.tip{color:#567bad}
+.login-box label,.compose label{color:#305a96}
+.login-box input,.compose textarea,.checkin-code-input{color:#13386f;background:#f7fcff;border-color:#bddaf3}
+.primary{background:linear-gradient(105deg,#137dd9,#5266e7);box-shadow:0 6px 20px #2984d445;color:#fff}
+.hello h1,.hello .eyebrow{color:#174488}.avatar{background:linear-gradient(145deg,#86d9ff,#6c8ef6);border-color:#b9edff}
+.event-hero{min-height:200px}.event-hero h2{font-size:24px;color:#fff;text-shadow:0 1px 12px #164ba5}
+.feature{color:#16427d}.feature small,.info-line small,.program small,.message small,.stat-strip small,.profile p{color:#6384b2}
+.section-title span,.compose-footer span{color:#7b9cbe}.checkin-icon{background:#d7edff;color:#1986cf}.mini{background:#e9f3ff;border:1px solid #7cbdea;color:#1964af}
+.stat-strip b,.votes,.rank strong{color:#1873c4}.message p,.rank,.profile h2{color:#234576}.bubble-avatar{background:#d5efff;color:#1383cd}.empty{color:#688ba9}
+.program-thumb{background:linear-gradient(135deg,#46b7ea,#4c78e6)}.option{color:#164278;background:#f4f9ff;border-color:#c1dcf5}.option span,.rank-num{color:#357bdd}
+.quiz-box h2,.quiz-box .muted,.quiz-box .chip{color:#1a477e}.chip{background:#e5f5ff;color:#336fb0;border:1px solid #9dceef}
+.profile-avatar{background:linear-gradient(135deg,#48baf7,#536ff1)}.prize-card p{color:#668bb3}.logout{color:#4371a6;border-color:#b8d4e7}
+.bottom-nav{background:#f7fbfff5;border-top-color:#c3dff1}.bottom-nav button{color:#7192b6}.bottom-nav button.active{color:#0b83cf}
+.toast{background:#155bb0}
+@media (max-width:380px){.header strong{font-size:13px}.intro h1{font-size:22px}}
+
+
+/* V5 · 炫彩未来校园主题：独立主题层（不修改任何业务逻辑） */
+:root{--party-cyan:#25d8ff;--party-purple:#8b54ff;--party-pink:#f65ed8;--party-blue:#165ecb;--party-gold:#ffd78b}
+body{background:#d8e7ff}
+.phone-shell{background:linear-gradient(180deg,#092772 0,#3d67c9 190px,#e9f3ff 430px,#f4f8ff 100%)}
+.header{position:relative;border-bottom:1px solid #cbf4ff66}
+.header::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--party-cyan),var(--party-pink),transparent);opacity:.9}
+.brand-mark{background:linear-gradient(135deg,#33d8ff,#6358ed 55%,#ec64d5);color:white;box-shadow:0 3px 17px #f362dd55,0 4px 25px #2ca7ff77}
+.header .eyebrow{color:#c6eeff}
+.header strong{color:#fff;text-shadow:0 1px 8px #2b4a9a}
+.glow-a{background:#d05bff;opacity:.34}
+.glow-b{background:#38c6ff;opacity:.3}
+.hero{background-image:linear-gradient(160deg,#112d85d1 0%,#2844a981 33%,#091f507a 100%),url('/campus-scene.webp');background-position:center,center 58%;background-size:cover;border:1px solid #b9f1ff;color:#fff;box-shadow:0 18px 35px #265aa843,0 0 0 1px #ffcaff33 inset}
+.hero::after{content:'';position:absolute;bottom:-55px;left:-30px;right:-30px;height:90px;pointer-events:none;background:linear-gradient(90deg,#31ddff7a,#ed53d27c,#ffcb7080,#44d8ff70);filter:blur(38px)}
+.intro{min-height:280px;padding:32px 22px 72px}
+.hero h1{font-size:clamp(23px,6.7vw,31px);line-height:1.48;text-shadow:0 3px 14px #021a56,0 0 22px #395fc2}
+.hero em{color:#fcefff;text-shadow:0 0 15px #ee79ff}
+.hero-badge{border-color:#a2ebffb8;background:#0b3876a6;box-shadow:0 0 20px #76baff43}
+.hero p{color:#fff5ff;text-shadow:0 2px 9px #001e4e}
+.glass{background:linear-gradient(135deg,#fffdfaef,#f1f8fff5);border:1px solid #c5dffc;box-shadow:0 7px 26px #355eb31c}
+.primary{background:linear-gradient(105deg,#127fda,#675ee7 54%,#b44bce);box-shadow:0 7px 18px #7e6fe748}
+.primary:not(:disabled):hover{filter:brightness(1.08)}
+.feature-icon.pink,.pink{background:#ffe2f9;color:#de3eac}
+.feature-icon.blue,.blue{background:#e0f7ff;color:#168acc}
+.feature-icon.purple,.purple{background:#ebe6ff;color:#8661d7}
+.feature-icon.gold,.gold{background:#fff0da;color:#df8c28}
+.event-hero{min-height:204px;background-position:center,center 62%}
+.bottom-nav{background:#fafcffed;box-shadow:0 -7px 22px #173b7619}
+.bottom-nav button.active{color:#a33bd7}
+.bottom-nav button.active span{filter:drop-shadow(0 0 9px #ad77ed77)}
+.stat-strip b,.votes,.rank strong{color:#624fd1}
+.chip{background:#f0edff;color:#5f52bf;border:1px solid #d2c9ff}
+.program-thumb{background:linear-gradient(145deg,#17bfe6,#6c5ded,#ed78ca)}
+.checkin-icon,.bubble-avatar{background:#e6e7ff;color:#8c50d5}
+@media(max-width:380px){.hero h1{font-size:23px}.intro{min-height:258px}}
+
+/* V6 · 个人一次性领奖凭证 */
+.claim-ticket{display:grid;gap:12px;justify-items:center;margin-top:14px;width:100%}
+.claim-ticket .tip{font-size:12px;line-height:1.65;text-align:center;max-width:310px;margin:0;color:#6b6b9e}
+.claim-code{max-width:100%;overflow-wrap:anywhere;border-radius:16px;padding:16px 18px;border:1px solid #b9b9ff;background:linear-gradient(125deg,#eef9ff,#f5edff);font-weight:800;letter-spacing:3px;font-size:clamp(17px,5vw,25px);color:#3b55b6;box-shadow:0 7px 25px #6d6aca22;user-select:all}
+
+/* V7 现场临时暂停提示 */
+.student-pause-notice{position:relative;z-index:5;margin:8px 16px 12px;background:linear-gradient(105deg,#602a77,#315ead);color:white;padding:13px 17px;font-size:13px;border-radius:14px;border:1px solid #f3a4ed;box-shadow:0 5px 20px #39277355;line-height:1.6}
+
+
+/* V11 · 院徽官方标识 + 炫彩未来校园统一主题 */
+.brand-mark.academy-emblem{height:46px;width:46px;border-radius:50%;display:block;object-fit:contain;background:#fff;box-shadow:0 0 0 2px #b4edffb3,0 0 24px #38c3ff91;flex-shrink:0}
+.header{height:83px;gap:12px}.header strong{font-size:clamp(12px,3.6vw,15px)}
+.hero{isolation:isolate;border-color:#9ff2ffd8;box-shadow:0 12px 38px #2d91e944,0 0 0 1px #f39efd38}
+.intro,.event-hero{background-image:linear-gradient(115deg,#051c66ed 2%,#143c94bc 52%,#3a2b83ac 100%),url('/campus-scene.webp');background-position:center;background-size:cover}
+.intro::after,.event-hero::after{content:'';position:absolute;bottom:0;inset-inline:0;height:4px;background:linear-gradient(90deg,#34e5ff,#8872ff,#fa67cb,#ffd084);z-index:1}
+.intro-emblem,.event-emblem{position:absolute;right:16px;top:18px;width:65px;height:65px;object-fit:contain;filter:drop-shadow(0 0 12px #6fd4ffe0);border-radius:50%;background:#fff;opacity:.96}
+.intro .hero-badge,.event-hero .hero-badge{max-width:calc(100% - 82px);letter-spacing:1px}
+.intro h1,.event-hero h2{position:relative;z-index:2;text-shadow:0 3px 18px #081c6e}
+.intro h1{font-size:clamp(22px,5.3vw,28px)}.event-hero h2{font-size:clamp(22px,5.3vw,27px)}
+.phone-shell{background:radial-gradient(circle at 70% 0%,#1c328f44,transparent 37%),#091630}
+.primary{background:linear-gradient(104deg,#0e99e3,#6663e8 54%,#c657cc)!important;box-shadow:0 5px 21px #526de75d}
+.glass{border-color:#84b1fc62}
+@media(max-width:355px){.header strong{font-size:12px}.brand-mark.academy-emblem{width:39px;height:39px}.header{gap:7px}.live-tag{padding:5px 7px}}

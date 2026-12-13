@@ -1,0 +1,196 @@
+
+> welcome-party-2026@0.6.0 test
+> node --test apps/server/test/*.test.js
+
+TAP version 13
+# Subtest: 演示账号必须同时匹配编号与姓名
+ok 1 - 演示账号必须同时匹配编号与姓名
+  ---
+  duration_ms: 3.488554
+  type: 'test'
+  ...
+# Subtest: 签到幂等：同一人重复签到只有一条
+ok 2 - 签到幂等：同一人重复签到只有一条
+  ---
+  duration_ms: 0.947271
+  type: 'test'
+  ...
+# Subtest: 未签到无法发送弹幕或投票
+ok 3 - 未签到无法发送弹幕或投票
+  ---
+  duration_ms: 0.661139
+  type: 'test'
+  ...
+# Subtest: 发送弹幕需人工审核，且五秒内限制重复发送
+ok 4 - 发送弹幕需人工审核，且五秒内限制重复发送
+  ---
+  duration_ms: 1.673647
+  type: 'test'
+  ...
+# Subtest: 每人每节目只投一次，允许给不同节目投票
+ok 5 - 每人每节目只投一次，允许给不同节目投票
+  ---
+  duration_ms: 2.390362
+  type: 'test'
+  ...
+# Subtest: 抽奖跨轮不重复中奖，开奖请求幂等，奖品数量约束
+ok 6 - 抽奖跨轮不重复中奖，开奖请求幂等，奖品数量约束
+  ---
+  duration_ms: 2.333802
+  type: 'test'
+  ...
+# Subtest: 抽奖不得超过奖项余额，抽中名单不应泄露完整编号
+ok 7 - 抽奖不得超过奖项余额，抽中名单不应泄露完整编号
+  ---
+  duration_ms: 0.869475
+  type: 'test'
+  ...
+# Subtest: 问答验证签到、唯一作答、评分与服务端截止时间
+ok 8 - 问答验证签到、唯一作答、评分与服务端截止时间
+  ---
+  duration_ms: 1.671943
+  type: 'test'
+  ...
+# (node:1079) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: 问答同一题可开启新场次，同一场次限制一次作答
+ok 9 - 问答同一题可开启新场次，同一场次限制一次作答
+  ---
+  duration_ms: 5.365189
+  type: 'test'
+  ...
+# Subtest: 签到暂停、弹幕禁言、奖项库存限制
+ok 10 - 签到暂停、弹幕禁言、奖项库存限制
+  ---
+  duration_ms: 5.020454
+  type: 'test'
+  ...
+# Subtest: 奖项、节目、题库增改停用
+ok 11 - 奖项、节目、题库增改停用
+  ---
+  duration_ms: 2.361733
+  type: 'test'
+  ...
+# Subtest: 不同管理员角色具有不同权限且可以被禁用
+ok 12 - 不同管理员角色具有不同权限且可以被禁用
+  ---
+  duration_ms: 137.913122
+  type: 'test'
+  ...
+# Subtest: 本地 SQLite 状态持久化、恢复与会话不落盘
+ok 13 - 本地 SQLite 状态持久化、恢复与会话不落盘
+  ---
+  duration_ms: 4.271568
+  type: 'test'
+  ...
+# Subtest: 开奖重复请求返回同一结果，核销后中奖者仍无法再次参与
+ok 14 - 开奖重复请求返回同一结果，核销后中奖者仍无法再次参与
+  ---
+  duration_ms: 0.938169
+  type: 'test'
+  ...
+# Subtest: 动态签到口令要求正确且有效的六位码
+ok 15 - 动态签到口令要求正确且有效的六位码
+  ---
+  duration_ms: 0.609598
+  type: 'test'
+  ...
+# Subtest: V4 活动名称明确为信息与人工智能学院
+ok 16 - V4 活动名称明确为信息与人工智能学院
+  ---
+  duration_ms: 2.56739
+  type: 'test'
+  ...
+# Subtest: V4 抽奖阶段有服务器同步的倒计时、滚动和揭晓时间
+ok 17 - V4 抽奖阶段有服务器同步的倒计时、滚动和揭晓时间
+  ---
+  duration_ms: 2.183786
+  type: 'test'
+  ...
+# Subtest: V4 大屏口令鉴权，公开接口不暴露完整中奖人信息
+ok 18 - V4 大屏口令鉴权，公开接口不暴露完整中奖人信息
+  ---
+  duration_ms: 244.962938
+  type: 'test'
+  ...
+# Subtest: V4 持久化后开奖的时间线保持不变，但大屏授权令牌不落盘
+ok 19 - V4 持久化后开奖的时间线保持不变，但大屏授权令牌不落盘
+  ---
+  duration_ms: 152.084749
+  type: 'test'
+  ...
+# Subtest: V6 人工排除抽奖资格并可恢复，保留签到和投票资格
+ok 20 - V6 人工排除抽奖资格并可恢复，保留签到和投票资格
+  ---
+  duration_ms: 5.972402
+  type: 'test'
+  ...
+# Subtest: V6 中奖个人领奖码在公共接口中不可见，揭晓前学生不能读取
+ok 21 - V6 中奖个人领奖码在公共接口中不可见，揭晓前学生不能读取
+  ---
+  duration_ms: 1.848126
+  type: 'test'
+  ...
+# Subtest: V6 输入一次性领奖码核销，不能重复使用，允许带空格和连接符
+ok 22 - V6 输入一次性领奖码核销，不能重复使用，允许带空格和连接符
+  ---
+  duration_ms: 2.507621
+  type: 'test'
+  ...
+# Subtest: V6 播放动画期间不能提前领奖
+ok 23 - V6 播放动画期间不能提前领奖
+  ---
+  duration_ms: 0.472316
+  type: 'test'
+  ...
+# Subtest: V6 相同开奖请求号对应不同奖项或人数时必须拒绝
+ok 24 - V6 相同开奖请求号对应不同奖项或人数时必须拒绝
+  ---
+  duration_ms: 0.840861
+  type: 'test'
+  ...
+# Subtest: V6 作废后补抽一名，原中奖者永久不回池，库存以有效中奖数计
+ok 25 - V6 作废后补抽一名，原中奖者永久不回池，库存以有效中奖数计
+  ---
+  duration_ms: 1.335889
+  type: 'test'
+  ...
+# Subtest: V6 禁止对未作废记录补抽；缺乏候选人时不能补抽
+ok 26 - V6 禁止对未作废记录补抽；缺乏候选人时不能补抽
+  ---
+  duration_ms: 0.598742
+  type: 'test'
+  ...
+# Subtest: V6 快照恢复包含资格、补抽记录和一次性领奖码，兼容 V5 快照
+ok 27 - V6 快照恢复包含资格、补抽记录和一次性领奖码，兼容 V5 快照
+  ---
+  duration_ms: 3.112619
+  type: 'test'
+  ...
+# Subtest: V6 学生会话8小时过期，主动退出立即无效，会话不随快照持久化
+ok 28 - V6 学生会话8小时过期，主动退出立即无效，会话不随快照持久化
+  ---
+  duration_ms: 1.029501
+  type: 'test'
+  ...
+# Subtest: V6 未揭晓中奖结果时即使管理员知道中奖ID也不能提前核销或作废
+ok 29 - V6 未揭晓中奖结果时即使管理员知道中奖ID也不能提前核销或作废
+  ---
+  duration_ms: 1.074777
+  type: 'test'
+  ...
+# Subtest: V6 从旧版快照迁移，为未核销中奖记录补领一次性码，不更改已经领奖状态
+ok 30 - V6 从旧版快照迁移，为未核销中奖记录补领一次性码，不更改已经领奖状态
+  ---
+  duration_ms: 1.234262
+  type: 'test'
+  ...
+1..30
+# tests 30
+# suites 0
+# pass 30
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 501.692867
