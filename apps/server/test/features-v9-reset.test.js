@@ -15,7 +15,7 @@ const make = () => {
 };
 function collect(e){
   e.checkin('u1');
-  e.sendMessage('u1','欢迎新同学');
+  e.sendMessage('u1','欢迎各位同学');
   e.vote('u1','show01');
   e.startQuiz('q1',45);
   e.answer('u1',2);
@@ -27,7 +27,7 @@ function collect(e){
 test('V9 仅清空活动记录，保留授权名单、节目配置与技术管理员',()=>{
   const {engine:e}=make();
   e.createAdmin({username:'staff01',password:'SamplePassword123456',role:'technician'});
-  e.upsertProgram({name:'定制节目',type:'舞蹈',team:'学院'});
+  e.upsertProgram({name:'定制节目',type:'舞蹈',team:'校园社团'});
   collect(e);
   const originalRoster=structuredClone(e.roster);
   const originalPrograms=structuredClone(e.programs);
@@ -53,7 +53,7 @@ test('V9 恢复默认模板模式保留授权名单与管理员但删除自定�
   e.setCheckinOpen(false);e.setVoteOpen(false);
   const originalRoster=e.roster.length;
   const oldEvent=e.event.id;
-  e.resetActivity({mode:'factory',nextEvent:{title:'信息与人工智能学院2027迎新晚会',date:'2027-10-30',subtitle:'WELCOME'},actor:'owner'});
+  e.resetActivity({mode:'factory',nextEvent:{title:'下一场校园晚会',date:'2027-10-30',subtitle:'CAMPUS GALA'},actor:'owner'});
   assert.equal(e.programs.length,0);
   assert.equal(e.prizes.length,0);
   assert.equal(e.questions.length,0);
@@ -141,8 +141,8 @@ test('V9 模式与新活动日期校验：无效输入不得影响历史数据',
   e.checkins.set('u1',Date.now());
   for(const details of [
     {mode:'random'},
-    {mode:'factory',nextEvent:{title:'新迎新活动',date:'明天'}},
-    {mode:'factory',nextEvent:{title:'新迎新活动',date:'2026-11-31'}}
+    {mode:'factory',nextEvent:{title:'新校园晚会',date:'明天'}},
+    {mode:'factory',nextEvent:{title:'新校园晚会',date:'2026-11-31'}}
   ]) {
     assert.throws(()=>e.resetActivity(details));
     assert.equal(e.checkins.size,1);
@@ -164,7 +164,7 @@ test('V9 新活动离线名单轮换仅在重置后允许，且替换前会备�
     writeFileSync(authorized,JSON.stringify(newRoster));
     const store=new LocalStore(path);
     const e=new PartyEngine();e.setCheckinOpen(false);e.setVoteOpen(false);
-    let reset=e.resetActivity({mode:'factory',nextEvent:{title:'2027年度新生迎新晚会',date:'2027-09-15'}});
+    let reset=e.resetActivity({mode:'factory',nextEvent:{title:'下一场校园晚会',date:'2027-09-15'}});
     store.saveReset(e.snapshot(),{actor:'owner',mode:'factory',backupFile:'from-reset.sqlite',removed:reset.removed});
     store.close();
     const tool= fileURLToPath(new URL('../../../scripts/replace-roster.mjs',import.meta.url));

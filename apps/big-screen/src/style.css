@@ -2,7 +2,7 @@
 *{box-sizing:border-box}html,body,#app{margin:0;min-height:100%;width:100%;font-family:'Microsoft YaHei','PingFang SC',Arial,sans-serif}body{background:#06215b;color:#fff}
 button,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.5;cursor:not-allowed}
 .stage{position:relative;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 55% 42%,#1b70cf,#061c5a 80%)}
-.stage::before{content:'';position:absolute;inset:0;z-index:-3;background:linear-gradient(180deg,#05256da9,#105cad54 47%,#0e2c64be),url('/campus-scene.webp') center / cover no-repeat}
+.stage::before{content:'';position:absolute;inset:0;z-index:-3;background:linear-gradient(180deg,#05256da9,#105cad54 47%,#0e2c64be),url('/campus-background.png') center / cover no-repeat}
 .stage::after{content:'';position:absolute;inset:0;pointer-events:none;z-index:-2;background:repeating-linear-gradient(0deg,#ffffff08 0px,#ffffff08 1px,transparent 1px,transparent 78px),repeating-linear-gradient(90deg,#ffffff06 0px,#ffffff06 1px,transparent 1px,transparent 78px);opacity:.55}
 .ambient-orbit{position:absolute;z-index:-1;pointer-events:none;border-radius:50%;filter:blur(50px);opacity:.24;animation:ambient 10s ease-in-out infinite alternate}.ambient-a{width:44vw;height:37vw;top:6vh;left:-18vw;background:#18cafa}.ambient-b{width:42vw;height:32vw;bottom:-16vw;right:-11vw;background:#925fff;animation-delay:-4s}
 @keyframes ambient{to{transform:translate(4vw,-3vh) scale(1.3)}}
@@ -12,7 +12,7 @@ button,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.5;curso
 .welcome-stage{justify-content:flex-start;padding-top:clamp(70px,10vh,145px)}
 .welcome-copy{width:100%;filter:drop-shadow(0 4px 18px #003b84)}.welcome-copy h1{font-family:'STKaiti','KaiTi','Noto Serif CJK SC','Microsoft YaHei',serif;font-size:clamp(38px,5.6vw,90px);color:#fff;letter-spacing:5px;text-shadow:0 0 22px #5cc7ff,0 6px 18px #042a79;margin:23px 0 6px}.welcome-copy h2{font-size:clamp(29px,3.7vw,60px);letter-spacing:16px;margin:0;color:#f9fdff;text-shadow:0 0 18px #54c6ff}.welcome-date{font-size:clamp(12px,1.5vw,21px);letter-spacing:.5em;color:#e0edff;margin-top:22px}
 .number-cards{display:flex;align-items:stretch;justify-content:center;gap:22px;margin-top:auto;padding-top:50px;max-width:90vw}.number-cards>div{min-width:155px;display:grid;gap:6px;padding:13px 27px;background:#07357bd9;border:1px solid #9bddff7b;border-radius:14px;backdrop-filter:blur(12px)}.number-cards b{font-size:clamp(24px,2.5vw,36px);color:#fff}.number-cards small{font-size:12px;color:#c2e8ff}
-.scene-danmaku::before,.scene-lottery::before,.scene-voting::before,.scene-quiz::before,.scene-winners::before{background:linear-gradient(150deg,#06183fea,#0756a6d9 52%,#100c48ef),url('/campus-scene.webp') center/cover no-repeat}
+.scene-danmaku::before,.scene-lottery::before,.scene-voting::before,.scene-quiz::before,.scene-winners::before{background:linear-gradient(150deg,#06183fea,#0756a6d9 52%,#100c48ef),url('/campus-background.png') center/cover no-repeat}
 .danmaku-wall{width:min(1180px,91vw);height:min(56vh,540px);display:flex;flex-direction:column;justify-content:center;gap:15px;overflow:hidden}.danmaku-line{border:1px solid #a9eaff82;background:#072b76c9;padding:15px 28px;border-radius:34px;font-size:clamp(16px,1.75vw,29px);text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;animation:slideIn .7s ease-out both;box-shadow:0 8px 20px #001a4660}.danmaku-line:nth-child(2n){align-self:flex-end}.bubble-label{display:inline-block;color:#8be7ff;font-weight:700;margin-right:17px}.waiting{color:#d7eaff;font-size:clamp(17px,2vw,28px)}@keyframes slideIn{from{transform:translateX(50px);opacity:0}to{transform:none;opacity:1}}
 /* 倒计时+能量环+数据流抽号 */
 .lottery-stage{overflow:hidden}.lottery-stage::before{content:'';position:absolute;inset:4% 10%;border-radius:50%;background:repeating-conic-gradient(from 0deg,#20c7ff08 0deg 10deg,transparent 10deg 18deg);animation:spin 32s linear infinite;z-index:-1;pointer-events:none}
@@ -40,16 +40,15 @@ button,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.5;curso
 
 /* V5 · 炫彩未来校园 LED 主题：16:9 画面 + 实时场景适配 */
 .stage{background:#071955}
-.stage::before{background:linear-gradient(155deg,#0e27699c,#091a5594),url('/campus-scene.webp') center center/cover no-repeat}
-.scene-welcome::before{background:linear-gradient(180deg,#05194400 0%,#05194400 67%,#0619477d 87%,#061947c4 100%),url('/welcome-main.webp') center center/cover no-repeat}
-.scene-danmaku::before,.scene-lottery::before,.scene-voting::before,.scene-quiz::before,.scene-winners::before{background:linear-gradient(155deg,#061e59ee,#182d78cf 48%,#1b164cee),url('/campus-scene.webp') center/cover no-repeat}
+.stage::before{background:linear-gradient(155deg,#0e27699c,#091a5594),url('/campus-background.png') center center/cover no-repeat}
+.scene-welcome::before{background:linear-gradient(180deg,#05194400 0%,#05194400 67%,#0619477d 87%,#061947c4 100%),url('/campus-background.png') center center/cover no-repeat}
+.scene-danmaku::before,.scene-lottery::before,.scene-voting::before,.scene-quiz::before,.scene-winners::before{background:linear-gradient(155deg,#061e59ee,#182d78cf 48%,#1b164cee),url('/campus-background.png') center/cover no-repeat}
 .ambient-a{background:#36e5ff;opacity:.32}.ambient-b{background:#ef5bdd;opacity:.28}
 .stage-header{background:#0b2358bc;border-bottom:1px solid #a5deff5c;box-shadow:0 5px 30px #091c6477}
 .stage-logo{border-color:#a1ebff;background:linear-gradient(135deg,#1d94e480,#b44edc7d);box-shadow:0 0 22px #6a8af877}
 .stage-footer{background:#0c2556c4;border-top:1px solid #c8ddff58}
 .scene-welcome .stage-header,.scene-welcome .stage-footer{display:none}
 .welcome-stage{padding:0 4vw clamp(16px,3.4vh,44px);justify-content:flex-end}
-.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .welcome-bottom{display:flex;gap:16px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:auto}
 .welcome-date,.welcome-connection{display:inline-flex;align-items:center;gap:12px;font-size:clamp(12px,1.2vw,19px);font-weight:700;letter-spacing:3px;color:#fff;background:#0b2b69ac;border:1px solid #b6ddff8a;box-shadow:0 3px 15px #091d6470,inset 0 0 18px #5de1ff25;backdrop-filter:blur(16px);border-radius:24px;padding:10px 22px;margin:0}
 .welcome-date span{font-size:.85em;color:#d6eaff;letter-spacing:1px}.welcome-connection{font-size:clamp(11px,1vw,16px);letter-spacing:1px}.welcome-connection i{width:8px;height:8px;border-radius:50%;background:#46f3be;box-shadow:0 0 10px #34f2c5}
@@ -75,23 +74,24 @@ button,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.5;curso
 @media(max-width:780px){.number-cards>div{min-width:0;padding:9px 12px}.welcome-date,.welcome-connection{letter-spacing:1px}}
 
 /* V7 紧急暂停大屏提示：覆盖原场景，不泄露管理员暂停原因 */
-.screen-emergency{position:fixed;inset:0;z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:22px;background:linear-gradient(135deg,#061340f0,#1b2469f5 60%,#47266df0),url('/campus-scene.webp') center/cover;color:#fff}
+.screen-emergency{position:fixed;inset:0;z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:22px;background:linear-gradient(135deg,#061340f0,#1b2469f5 60%,#47266df0),url('/campus-background.png') center/cover;color:#fff}
 .screen-emergency h1{font-size:clamp(38px,5vw,88px);line-height:1.15;margin:0;text-shadow:0 0 35px #81d6ff}.screen-emergency p{font-size:clamp(19px,2vw,34px);color:#ceeaff;margin:0}.screen-emergency span{font-size:16px;letter-spacing:3px;color:#b4c3ff}
 .emergency-symbol{display:grid;place-items:center;width:125px;height:125px;border-radius:50%;border:3px solid #ff83c0;background:#ba297f66;color:#fff;font-size:84px;box-shadow:0 0 110px #cf7ced,0 0 25px #7ac9ff;animation:emergency-pulse 1.5s ease-in-out infinite alternate}@keyframes emergency-pulse{from{transform:scale(.96);opacity:.75}to{transform:scale(1.06);opacity:1}}
 
 
-/* V11 · 含真实院徽的完整晚会主视觉。交互场景使用无标题背景，避免字体重复。 */
-.scene-welcome::before{background:linear-gradient(180deg,transparent 0%,transparent 72%,#051a4385 91%,#051a43c2 100%),url('/welcome-main.webp') center center / contain no-repeat!important;background-color:#05215a!important}
+/* 校园晚会通用背景；活动标题由页面文字显示。 */
+.scene-welcome::before{background:linear-gradient(180deg,transparent 0%,transparent 72%,#051a4385 91%,#051a43c2 100%),url('/campus-background.png') center center / contain no-repeat!important;background-color:#05215a!important}
 .scene-welcome{background:#05215a}
-.stage-logo.academy-emblem{width:52px;height:52px;object-fit:contain;background:#fff;border:2px solid #b3eaff;border-radius:50%;box-shadow:0 0 25px #49c8ff8c}
-.screen-login-symbol.academy-emblem{display:block;width:118px;height:118px;margin:0 auto 16px;border-radius:50%;background:#fff;object-fit:contain;box-shadow:0 0 30px #6bdeff8b}
+.stage-logo.event-logo{width:52px;height:52px;object-fit:contain;background:#fff;border:2px solid #b3eaff;border-radius:50%;box-shadow:0 0 25px #49c8ff8c}
+.screen-login-symbol.event-logo{display:block;width:118px;height:118px;margin:0 auto 16px;border-radius:50%;background:#fff;object-fit:contain;box-shadow:0 0 30px #6bdeff8b}
 .stage-header .identity b{letter-spacing:.1em}
 .scene-welcome .ambient-orbit{opacity:.08}
-.welcome-stage{padding-bottom:clamp(12px,2vh,30px)}
+.welcome-stage{padding-top:clamp(24px,5vh,70px);padding-bottom:clamp(12px,2vh,30px)}
+.welcome-copy{margin-bottom:auto}.welcome-emblem{width:clamp(64px,8vw,112px);height:clamp(64px,8vw,112px);object-fit:contain;filter:drop-shadow(0 0 20px #7ce3ff);margin-bottom:16px}
 .welcome-date,.welcome-connection{padding:8px 17px;font-size:clamp(11px,1vw,16px)}
 .number-cards{margin-top:10px}
 .number-cards>div{background:linear-gradient(130deg,#093878d9,#4e2d87e5);border:1px solid #aff2ffb5;box-shadow:0 0 19px #3dd9ff4a}
 /* More vivid, still readable, award / audience screens */
-.scene-lottery::before,.scene-danmaku::before,.scene-voting::before,.scene-quiz::before,.scene-winners::before{background:linear-gradient(130deg,#091a56eb,#15347edc 48%,#3e1c66dd),url('/campus-scene.webp') center/cover no-repeat}
+.scene-lottery::before,.scene-danmaku::before,.scene-voting::before,.scene-quiz::before,.scene-winners::before{background:linear-gradient(130deg,#091a56eb,#15347edc 48%,#3e1c66dd),url('/campus-background.png') center/cover no-repeat}
 @media(max-aspect-ratio:16/9){.scene-welcome::before{background-size:cover!important}}
-@media(prefers-reduced-motion:reduce){.stage-logo.academy-emblem,.screen-login-symbol.academy-emblem{animation:none!important}}
+@media(prefers-reduced-motion:reduce){.stage-logo.event-logo,.screen-login-symbol.event-logo{animation:none!important}}

@@ -4,7 +4,7 @@ const now = () => new Date().toISOString();
 const uid = (prefix) => `${prefix}_${randomBytes(8).toString('hex')}`;
 const fail = (code, message) => { const e = new Error(message); e.status = code; throw e; };
 const maskName = (name) => name?.length > 1 ? `${name[0]}${'*'.repeat(Math.max(1, name.length - 1))}` : '*';
-export const STUDENT_NO_PATTERN = /^202[0-9]0500[0-9]{4}$/;
+export const STUDENT_NO_PATTERN = /\S/;
 const maskNumber = (number) => { const s = String(number || ''); return s.length > 6 ? `${s.slice(0,4)}***${s.slice(-2)}` : `${s.slice(0,2)}***${s.slice(-1)}`; };
 
 const seedRoster = Array.from({ length: 40 }, (_, index) => ({
@@ -13,8 +13,8 @@ const seedRoster = Array.from({ length: 40 }, (_, index) => ({
 }));
 
 const seedPrograms = [
-  { id: 'show01', name: '星河初见', type: '开场舞', team: '学院艺术团' },
-  { id: 'show02', name: '青春留声机', type: '歌曲串烧', team: '新生代表' },
+  { id: 'show01', name: '星河初见', type: '开场舞', team: '校园艺术团' },
+  { id: 'show02', name: '青春留声机', type: '歌曲串烧', team: '学生代表' },
   { id: 'show03', name: '乘风逐梦', type: '舞台剧', team: '学生会' },
   { id: 'show04', name: '热爱无界', type: '乐队表演', team: '校园乐队' }
 ];
@@ -24,7 +24,7 @@ const seedPrizes = [
   { id: 'first', name: '一等奖', gift: '特别惊喜大奖', quantity: 1 }
 ];
 const seedQuestions = [
-  { id: 'q1', title: '迎新晚会的正式活动日期是？', choices: ['10 月 20 日', '10 月 25 日', '10 月 31 日', '11 月 1 日'], answer: 2, points: 10 },
+  { id: 'q1', title: '参加校园晚会互动时，以下哪种做法是正确的？', choices: ['冒用他人学号', '发布不友善弹幕', '文明互动并遵守现场秩序', '重复领取他人奖品'], answer: 2, points: 10 },
   { id: 'q2', title: 'HTTP 协议通常工作在哪一层？', choices: ['物理层', '网络层', '传输层', '应用层'], answer: 3, points: 10 },
   { id: 'q3', title: '哪一种结构采用先进先出规则？', choices: ['栈', '队列', '二叉树', '图'], answer: 1, points: 10 }
 ];
@@ -76,7 +76,7 @@ export class PartyEngine {
     this.emergency = { active:false, reason:'', startedAt:null, previousStatus:null };
     this.moderationMode = 'manual';
     this.audit = [];
-    this.event = { id: 'welcome2026', title: '信息与人工智能学院迎新晚会', date: '2026-10-31', subtitle: '2026 WELCOME PARTY' };
+    this.event = { id: 'campus-gala', title: '校园晚会', date: '', subtitle: 'CAMPUS GALA' };
     this.lotteryPresentation = null;
     this.screenTokens = new Map();
   }
@@ -85,7 +85,7 @@ export class PartyEngine {
     const no = String(studentNo || '').trim();
     const studentName = String(name || '').normalize('NFKC').trim().replace(/\s+/g, ' ');
     if (this.selfRegistration) {
-      if (!STUDENT_NO_PATTERN.test(no)) fail(400, '学号须为 12 位且符合 202x0500xxxx 格式。');
+      if (!STUDENT_NO_PATTERN.test(no)) fail(400, '请填写学号。');
       if (studentName.length < 2 || studentName.length > 40 || !/^[\p{L}\p{M}·•\s'-]+$/u.test(studentName))
         fail(400, '请填写 2–40 字的真实姓名（仅支持文字和姓名连接符）。');
       let participant = this.roster.find(p => p.studentNo === no);

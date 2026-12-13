@@ -23,7 +23,7 @@ test('未签到无法发送弹幕或投票', () => {
 });
 test('发送弹幕需人工审核，且五秒内限制重复发送', () => {
   let t=100000;const e=new PartyEngine({clock:()=>t});e.checkin('u1');
-  const x=e.sendMessage('u1','迎新晚会你好');
+  const x=e.sendMessage('u1','校园晚会你好');
   assert.equal(x.status,'pending');
   assert.equal(e.publicState().messages.length,0);
   assert.throws(()=>e.sendMessage('u1','另一条'), {status:429});

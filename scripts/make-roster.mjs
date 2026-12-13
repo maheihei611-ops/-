@@ -1,4 +1,4 @@
-// 仅在获得学院授权的数据处理环境离线运行；原始 CSV 与分发凭证不得上传公共仓库。
+// 仅在获得主办方授权的数据处理环境离线运行；原始 CSV 与分发凭证不得上传公共仓库。
 import { randomBytes, createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { resolve, join } from 'node:path';
@@ -51,4 +51,4 @@ writeFileSync(dispatchPath,'\uFEFF'+dispatch.map(r=>r.map(cell).join(',')).join(
 console.log(`已处理 ${records.length} 条授权记录。`);
 console.log('部署用名单（无明文入场码）:',rosterPath);
 console.log('离线分发文件（包含明文入场码；绝不可上传服务器或 GitHub）:',dispatchPath);
-console.log('请由学院依照授权流程分发凭证并妥善保管/到期删除分发表。');
+console.log('请由主办方依照授权流程分发凭证并妥善保管/到期删除分发表。');

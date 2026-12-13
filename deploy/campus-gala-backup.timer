@@ -1,0 +1,10 @@
+[Unit]
+Description=Backup Campus Gala SQLite every 15 minutes during event preparation
+
+[Timer]
+OnCalendar=*:0/15
+Persistent=true
+Unit=campus-gala-backup.service
+
+[Install]
+WantedBy=timers.target

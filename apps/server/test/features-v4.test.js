@@ -8,9 +8,9 @@ const demo = (clock)=> new PartyEngine({clock,roster:[
  {id:'p3',studentNo:'DEMO003',name:'演示同学03'}
 ]});
 
-test('V4 活动名称明确为信息与人工智能学院',()=>{
+test('V4 默认活动采用通用校园晚会名称',()=>{
  const e=demo(()=>100000);
- assert.equal(e.publicState().event.title,'信息与人工智能学院迎新晚会');
+ assert.equal(e.publicState().event.title,'校园晚会');
  assert.deepEqual(e.login('DEMO001','演示同学01').me.displayName,'演示同学01');
  assert.throws(()=>e.login('DEMO001','演示同学02'),{status:401});
 });

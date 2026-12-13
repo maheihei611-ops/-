@@ -41,7 +41,7 @@ const saved = store.load();
 if(config.isProduction && config.authMode === 'roster') assertRosterMatches(saved,config.roster);
 // 在生产自助登记模式下，严禁将旧版 DEMO/名单数据库直接当作新活动数据库使用。
 if(config.authMode === 'self_register' && saved && saved.selfRegistration !== true)
-  throw new Error('检测到非自助登记模式的旧数据库。请备份并为 V10 使用新的 PARTY_DB_PATH。');
+  throw new Error('检测到非自助登记模式的旧数据库。请备份并为自助登记活动使用新的 PARTY_DB_PATH。');
 const engine = new PartyEngine({
   ...(config.roster ? {roster:config.roster} : {}),
   requireEntryCode:config.requireEntryCode,
@@ -98,7 +98,7 @@ const broadcastReveal = () => {
 };
 const csv = (rows) => '\ufeff'+rows.map(row=>row.map(csvCell).join(',')).join('\r\n');
 
-app.get('/api/health', (_req,res)=>ok(res,{service:'welcome-party-api',version:'0.9.0-rc.1',mode:config.isProduction?'DEPLOYMENT_RC_SQLITE':'LOCAL_DEMO_SQLITE',time:new Date().toISOString()}));
+app.get('/api/health', (_req,res)=>ok(res,{service:'campus-gala-api',version:'0.9.0-rc.1',mode:config.isProduction?'DEPLOYMENT_RC_SQLITE':'LOCAL_DEMO_SQLITE',time:new Date().toISOString()}));
 app.get('/api/public/state', (_req,res)=>ok(res,{data:engine.publicState()}));
 app.post('/api/screen/login',screenLimit,wrap((req,res)=>ok(res,engine.loginScreen(req.body?.code,screenPassword))));
 app.get('/api/screen/state',wrap((req,res)=>{engine.requireScreen(bearer(req));ok(res,{data:engine.screenState()});}));
@@ -224,12 +224,12 @@ app.get('/api/admin/export/:kind',wrap((req,res)=>{
 broadcastReveal();
 app.use((err,_req,res,_next)=>{
   const status=Number(err.status)||500;
-  if(status===500)console.error('[party-api]',err);
+  if(status===500)console.error('[campus-gala-api]',err);
   res.status(status).json({ok:false,error:status===500?'服务端发生错误':err.message});
 });
 io.on('connection',socket=>socket.emit('state:changed',{at:Date.now()}));
 server.listen(port,host,()=>{
-  console.log(`\n[信息与人工智能学院迎新晚会 V9 RC] http://${host}:${port}`);
+  console.log(`\n[校园晚会 API] http://${host}:${port}`);
   if(!config.isProduction){
     console.log(`[本地 owner 管理员口令] ${adminPassword}`);
     console.log(`[本地大屏专用访问口令] ${screenPassword}`);

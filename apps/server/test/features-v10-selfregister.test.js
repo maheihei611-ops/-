@@ -7,24 +7,25 @@ import {spawnSync} from 'node:child_process';
 import {PartyEngine,STUDENT_NO_PATTERN} from '../src/engine.js';
 import {LocalStore} from '../src/store.js';
 const make=()=>new PartyEngine({roster:[],selfRegistration:true,clock:()=>1000000,randInt:()=>123456});
-test('V10 学号必须匹配 202x0500xxxx 共12位',()=>{
-  assert.equal(STUDENT_NO_PATTERN.test('202405001234'),true);
-  for(const bad of ['20240500123','2024050012345','2024x5001234','202405011234','200405001234','DEMO001','20240500abcd'])
-    assert.equal(STUDENT_NO_PATTERN.test(bad),false,bad);
+test('V10 自助登记接受非空学号，不限定学校格式',()=>{
+  for(const valid of ['202405001234','S2025A01','A','校内001'])
+    assert.equal(STUDENT_NO_PATTERN.test(valid),true,valid);
+  for(const empty of ['', ' ', '\t\n'])
+    assert.equal(STUDENT_NO_PATTERN.test(empty),false);
 });
 test('V10 首次登录自助登记，后续相同信息复用内部ID与会话',()=>{
-  const e=make();const a=e.login('202405001234','张三');const b=e.login('202405001234','张三');
-  assert.equal(e.roster.length,1);assert.equal(a.me.id,b.me.id);assert.equal(e.meByToken(a.token),e.roster[0].id);
+  const e=make();const a=e.login(' S2025A01 ','张三');const b=e.login('S2025A01','张三');
+  assert.equal(e.roster.length,1);assert.equal(e.roster[0].studentNo,'S2025A01');assert.equal(a.me.id,b.me.id);assert.equal(e.meByToken(a.token),e.roster[0].id);
   assert.equal(e.publicState().selfRegistrationEnabled,true);
 });
-test('V10 学号已绑定姓名时不能覆盖，姓名/号码不得为空或乱码',()=>{
+test('V10 学号已绑定姓名时不能覆盖，学号非空且姓名符合规则',()=>{
   const e=make();e.login('202405001234','张三');
   assert.throws(()=>e.login('202405001234','李四'),{status:409});
-  assert.throws(()=>e.login('DEMO001','张三'),{status:400});
+  for(const empty of ['', ' ', '\t\n']) assert.throws(()=>e.login(empty,'张三'),{status:400});
   assert.throws(()=>e.login('202405001235','A'),{status:400});
   assert.equal(e.roster.length,1);
 });
-test('V10 登记成功≠签到，现场口令正确才获得抽奖资格',()=>{
+test('V10 登记后需凭正确现场口令签到才获得抽奖资格',()=>{
   const e=make();const {me}=e.login('202405001234','张三');
   assert.equal(me.checkedIn,false);assert.equal(e.drawPool().length,0);
   assert.throws(()=>e.checkin(me.id,''),{status:403});
@@ -50,7 +51,7 @@ test('V10 同场清空活动数据保留登记者，创建新活动清空全部�
   e.setCheckinOpen(false);e.setVoteOpen(false);
   e.resetActivity({mode:'records'});assert.equal(e.roster.length,1);
   assert.equal(e.checkinCodeRequired,true);
-  e.resetActivity({mode:'factory',nextEvent:{title:'信息与人工智能学院2027迎新晚会',date:'2027-10-31',subtitle:'2027 WELCOME'}});
+  e.resetActivity({mode:'factory',nextEvent:{title:'下一场校园晚会',date:'2027-10-31',subtitle:'CAMPUS GALA'}});
   assert.equal(e.roster.length,0);assert.equal(e.adminUsers.length,0);
 });
 test('V10 解除学号占用仅限未签到、无互动记录的自助登记者',()=>{

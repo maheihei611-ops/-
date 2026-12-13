@@ -9,7 +9,7 @@ body{background:#dcecff;color:#162d63}
 .live-tag{color:#c0efff;border-color:#8edfff55}
 .background-glow{opacity:.2}.glow-a{background:#58b9ff}.glow-b{background:#5aa3ee}
 .demo-ribbon{background:#e8f6ffec;color:#426894;border:1px solid #a7c8e9}
-.hero{background:linear-gradient(180deg,#082d7a78 0%,#2370c754 48%,#468dd544 100%),url('/campus-scene.webp') center/cover;border:1px solid #bde7ffb8;box-shadow:0 18px 38px #235ca73b}
+.hero{background:linear-gradient(180deg,#082d7a78 0%,#2370c754 48%,#468dd544 100%),url('/campus-background.png') center/cover;border:1px solid #bde7ffb8;box-shadow:0 18px 38px #235ca73b}
 .intro{min-height:260px;padding:34px 20px 66px}.hero h1{font-size:25px;line-height:1.65;color:#fff;text-shadow:0 2px 16px #003e90;position:relative;z-index:1}
 .hero em{color:#fff0d8;background:none;-webkit-background-clip:initial;background-clip:initial}
 .hero p{color:#f5faff;text-shadow:0 1px 6px #164a92;font-weight:600}
@@ -44,7 +44,7 @@ body{background:#d8e7ff}
 .header strong{color:#fff;text-shadow:0 1px 8px #2b4a9a}
 .glow-a{background:#d05bff;opacity:.34}
 .glow-b{background:#38c6ff;opacity:.3}
-.hero{background-image:linear-gradient(160deg,#112d85d1 0%,#2844a981 33%,#091f507a 100%),url('/campus-scene.webp');background-position:center,center 58%;background-size:cover;border:1px solid #b9f1ff;color:#fff;box-shadow:0 18px 35px #265aa843,0 0 0 1px #ffcaff33 inset}
+.hero{background-image:linear-gradient(160deg,#112d85d1 0%,#2844a981 33%,#091f507a 100%),url('/campus-background.png');background-position:center,center 58%;background-size:cover;border:1px solid #b9f1ff;color:#fff;box-shadow:0 18px 35px #265aa843,0 0 0 1px #ffcaff33 inset}
 .hero::after{content:'';position:absolute;bottom:-55px;left:-30px;right:-30px;height:90px;pointer-events:none;background:linear-gradient(90deg,#31ddff7a,#ed53d27c,#ffcb7080,#44d8ff70);filter:blur(38px)}
 .intro{min-height:280px;padding:32px 22px 72px}
 .hero h1{font-size:clamp(23px,6.7vw,31px);line-height:1.48;text-shadow:0 3px 14px #021a56,0 0 22px #395fc2}
@@ -77,11 +77,11 @@ body{background:#d8e7ff}
 .student-pause-notice{position:relative;z-index:5;margin:8px 16px 12px;background:linear-gradient(105deg,#602a77,#315ead);color:white;padding:13px 17px;font-size:13px;border-radius:14px;border:1px solid #f3a4ed;box-shadow:0 5px 20px #39277355;line-height:1.6}
 
 
-/* V11 · 院徽官方标识 + 炫彩未来校园统一主题 */
-.brand-mark.academy-emblem{height:46px;width:46px;border-radius:50%;display:block;object-fit:contain;background:#fff;box-shadow:0 0 0 2px #b4edffb3,0 0 24px #38c3ff91;flex-shrink:0}
+/* 校园晚会通用徽标与炫彩校园主题 */
+.brand-mark.event-logo{height:46px;width:46px;border-radius:50%;display:block;object-fit:contain;background:#fff;box-shadow:0 0 0 2px #b4edffb3,0 0 24px #38c3ff91;flex-shrink:0}
 .header{height:83px;gap:12px}.header strong{font-size:clamp(12px,3.6vw,15px)}
 .hero{isolation:isolate;border-color:#9ff2ffd8;box-shadow:0 12px 38px #2d91e944,0 0 0 1px #f39efd38}
-.intro,.event-hero{background-image:linear-gradient(115deg,#051c66ed 2%,#143c94bc 52%,#3a2b83ac 100%),url('/campus-scene.webp');background-position:center;background-size:cover}
+.intro,.event-hero{background-image:linear-gradient(115deg,#051c66ed 2%,#143c94bc 52%,#3a2b83ac 100%),url('/campus-background.png');background-position:center;background-size:cover}
 .intro::after,.event-hero::after{content:'';position:absolute;bottom:0;inset-inline:0;height:4px;background:linear-gradient(90deg,#34e5ff,#8872ff,#fa67cb,#ffd084);z-index:1}
 .intro-emblem,.event-emblem{position:absolute;right:16px;top:18px;width:65px;height:65px;object-fit:contain;filter:drop-shadow(0 0 12px #6fd4ffe0);border-radius:50%;background:#fff;opacity:.96}
 .intro .hero-badge,.event-hero .hero-badge{max-width:calc(100% - 82px);letter-spacing:1px}
@@ -90,4 +90,4 @@ body{background:#d8e7ff}
 .phone-shell{background:radial-gradient(circle at 70% 0%,#1c328f44,transparent 37%),#091630}
 .primary{background:linear-gradient(104deg,#0e99e3,#6663e8 54%,#c657cc)!important;box-shadow:0 5px 21px #526de75d}
 .glass{border-color:#84b1fc62}
-@media(max-width:355px){.header strong{font-size:12px}.brand-mark.academy-emblem{width:39px;height:39px}.header{gap:7px}.live-tag{padding:5px 7px}}
+@media(max-width:355px){.header strong{font-size:12px}.brand-mark.event-logo{width:39px;height:39px}.header{gap:7px}.live-tag{padding:5px 7px}}

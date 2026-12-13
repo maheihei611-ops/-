@@ -1,8 +1,8 @@
 # 首次申请证书前可使用该 HTTP 配置；获得证书后必须执行 Certbot HTTPS + redirect。
-# 将 party.example.com 替换为实际域名后，存放 /etc/nginx/sites-available/welcome-party
+# 将 campus-gala.example.com 替换为实际域名后，存放 /etc/nginx/sites-available/campus-gala
 server {
     listen 80;
-    server_name party.example.com;
+    server_name campus-gala.example.com;
     client_max_body_size 32k;
 
     location = / { return 302 /app/; }
@@ -11,17 +11,17 @@ server {
     location = /admin { return 302 /admin/; }
 
     location /app/ {
-        alias /opt/welcome-party/current/apps/student-h5/dist/;
+        alias /opt/campus-gala/current/apps/student-h5/dist/;
         try_files $uri $uri/ /app/index.html;
         add_header Cache-Control "no-store" always;
     }
     location /screen/ {
-        alias /opt/welcome-party/current/apps/big-screen/dist/;
+        alias /opt/campus-gala/current/apps/big-screen/dist/;
         try_files $uri $uri/ /screen/index.html;
         add_header Cache-Control "no-store" always;
     }
     location /admin/ {
-        alias /opt/welcome-party/current/apps/admin-web/dist/;
+        alias /opt/campus-gala/current/apps/admin-web/dist/;
         try_files $uri $uri/ /admin/index.html;
         add_header Cache-Control "no-store" always;
     }

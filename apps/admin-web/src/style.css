@@ -7,7 +7,7 @@
 
 /* V4 · 智慧蓝调控制台配色 */
 body{background:#eef6ff}
-.login-layout{background:linear-gradient(180deg,#0642a7b8,#0c6ec3b4),url('/campus-scene.webp') center/cover}
+.login-layout{background:linear-gradient(180deg,#0642a7b8,#0c6ec3b4),url('/campus-background.png') center/cover}
 .login-panel{background:#f3fafff5!important;border-color:#9fd4f5!important;color:#14366d!important;box-shadow:0 20px 60px #00377b35}
 .login-panel h1{color:#0c428e!important}.login-panel p,.login-panel .warning{color:#4e77a8!important}
 .login-panel .eyebrow{color:#176ebc!important}
@@ -28,9 +28,9 @@ body{background:#eef6ff}
 .chip{color:#2d68a4!important;border-color:#acd4f3!important;background:#edf7ff!important}
 
 
-/* V5 · 信息与人工智能学院：炫彩未来校园控制台 */
+/* 校园晚会炫彩控制台 */
 :root{--party-cyan:#27dafa;--party-violet:#8055ed;--party-magenta:#e95dcf;--party-gold:#ffcb84}
-.login-layout{background-image:linear-gradient(135deg,#072e86c4,#283ba59b 55%,#391b8ab7),url('/campus-scene.webp');background-position:center;background-size:cover}
+.login-layout{background-image:linear-gradient(135deg,#072e86c4,#283ba59b 55%,#391b8ab7),url('/campus-background.png');background-position:center;background-size:cover}
 .login-panel{border:1px solid #d6caff!important;box-shadow:0 25px 90px #071d655e,0 0 40px #ad83fa3b}
 .login-panel .primary{background:linear-gradient(100deg,#148deb,#7864e9 65%,#d366d5)!important}
 .sidebar{background:linear-gradient(170deg,#092c78,#211d66 64%,#411a81)!important;border-right:1px solid #88cbff45}
@@ -40,7 +40,7 @@ body{background:#eef6ff}
 .workspace{background:radial-gradient(ellipse at 90% 0,#eee4ff 0,transparent 42%),linear-gradient(145deg,#eef6ff,#faf8ff)!important}
 .topbar{background:#ffffffc4!important;border-color:#d1e1f8!important;backdrop-filter:blur(12px)}
 .topbar .eyebrow{color:#6a62cb}
-.intro{min-height:210px;background-image:linear-gradient(105deg,#072963e8 0%,#1b47a0c9 46%,#6140a76e 85%),url('/campus-scene.webp');background-size:cover;background-position:center,center 62%;border:1px solid #9bdefa99;box-shadow:0 10px 35px #214a9d39}
+.intro{min-height:210px;background-image:linear-gradient(105deg,#072963e8 0%,#1b47a0c9 46%,#6140a76e 85%),url('/campus-background.png');background-size:cover;background-position:center,center 62%;border:1px solid #9bdefa99;box-shadow:0 10px 35px #214a9d39}
 .intro::after{content:'';position:absolute;right:0;bottom:0;height:4px;width:100%;background:linear-gradient(90deg,#19dcff,#9271f8,#ec76d9,#ffc58c)}
 .intro h2{color:#fff!important;font-size:27px;text-shadow:0 2px 15px #00164d}
 .intro p{color:#e5f4ff!important;font-size:13px}
@@ -56,10 +56,10 @@ body{background:#eef6ff}
 .segmented{background:#edf2ff;border-color:#c8d6f4}
 .segmented button{color:#637fae}
 .segmented button.selected{background:linear-gradient(110deg,#287bca,#9268d8);color:#fff}
-.scene-preview{color:#fff;font-size:47px;text-shadow:0 0 24px #9edcfa;background-image:linear-gradient(140deg,#172f70b5,#473da594),url('/campus-scene.webp');background-size:cover;background-position:center}
-.scene-preview-welcome{background-image:url('/welcome-main.webp');background-size:cover;background-position:center;}
-.scene-preview-lottery{background-image:radial-gradient(circle at center,#a466e077,#101c66e6 70%),url('/campus-scene.webp')}
-.scene-preview-danmaku{background-image:linear-gradient(120deg,#102c72b0,#0c87b47e),url('/campus-scene.webp')}
+.scene-preview{color:#fff;font-size:47px;text-shadow:0 0 24px #9edcfa;background-image:linear-gradient(140deg,#172f70b5,#473da594),url('/campus-background.png');background-size:cover;background-position:center}
+.scene-preview-welcome{background-image:url('/campus-background.png');background-size:cover;background-position:center;}
+.scene-preview-lottery{background-image:radial-gradient(circle at center,#a466e077,#101c66e6 70%),url('/campus-background.png')}
+.scene-preview-danmaku{background-image:linear-gradient(120deg,#102c72b0,#0c87b47e),url('/campus-background.png')}
 .scene-card.now{border-color:#9062df!important;box-shadow:0 0 0 2px #d4b1ff80}
 .quick-grid button{background:linear-gradient(130deg,#eef6ff,#f0edff);color:#325b99;border-color:#c8daf2}
 .quick-grid button span{color:#a058ce}
@@ -101,14 +101,14 @@ body{background:#eef6ff}
 .reset-history{border-bottom:1px solid #e4e9f5;padding:12px 0}.reset-history b{display:block;color:#274578}.reset-history small{display:block;color:#637aa2;margin-top:5px;overflow-wrap:anywhere}
 
 
-/* V11 · 信息与人工智能学院院徽和炫彩校园主题 */
+/* 校园晚会通用徽标与炫彩校园主题 */
 .admin-login-emblem{display:block;width:84px;height:84px;object-fit:contain;margin:0 auto 13px;border-radius:50%;background:#fff;border:2px solid #c0efff;box-shadow:0 0 25px #86cbff99}
 .login-panel{text-align:left}.login-panel>.eyebrow,.login-panel>h1,.login-panel>p{text-align:center}
-.login-layout{background:linear-gradient(135deg,#062879dc,#292996b8 55%,#431c92b5),url('/campus-scene.webp') center/cover}
+.login-layout{background:linear-gradient(135deg,#062879dc,#292996b8 55%,#431c92b5),url('/campus-background.png') center/cover}
 .sidebar-emblem{width:48px;height:48px;object-fit:contain;border-radius:50%;background:white;box-shadow:0 0 0 2px #afebff,0 0 18px #6ac9ff9c;flex:none}
 .side-brand{align-items:center;gap:12px}
 .dashboard-emblem{position:absolute;right:30px;top:50%;width:112px;height:112px;object-fit:contain;transform:translateY(-50%);border-radius:50%;background:white;box-shadow:0 0 28px #80dcffb1;opacity:.92}
-.intro{position:relative;overflow:hidden;background-image:linear-gradient(105deg,#072b6bec 0%,#2253a5e2 49%,#4d39a8b8 100%),url('/campus-scene.webp')}
+.intro{position:relative;overflow:hidden;background-image:linear-gradient(105deg,#072b6bec 0%,#2253a5e2 49%,#4d39a8b8 100%),url('/campus-background.png')}
 .intro>div:first-child{position:relative;z-index:2;max-width:calc(100% - 150px)}
-.scene-preview-welcome{background-image:url('/welcome-main.webp');background-size:cover;background-position:center}
+.scene-preview-welcome{background-image:url('/campus-background.png');background-size:cover;background-position:center}
 @media(max-width:720px){.dashboard-emblem{width:64px;height:64px;right:16px}.intro>div:first-child{max-width:calc(100% - 78px)}}

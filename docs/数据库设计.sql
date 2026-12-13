@@ -137,4 +137,4 @@ CREATE INDEX audit_event_time ON audit_logs(event_id,created_at DESC);
 -- 3) 记录固定候选名单；4) 利用安全随机抽取；
 -- 5) 插入中奖名单，利用 UNIQUE(event_id,participant_id) 作为最终防线；
 -- 6) 在同一事务中更新轮次状态、库存/计数和审计日志并提交。
--- 注意：voided 中奖记录也占据全场唯一中奖槽位；补抽策略需要学院确认后再设计。
+-- 注意：voided 中奖记录也占据全场唯一中奖槽位；补抽策略需要主办方确认后再设计。

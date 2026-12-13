@@ -1,5 +1,7 @@
+历史记录：以下为原版本测试输出；模板通用化时仅替换机构及项目显示名称，未重新执行该历史测试。
 
-> welcome-party-2026@0.6.0 test
+
+> campus-gala@0.6.0 test
 > node --test apps/server/test/*.test.js
 
 TAP version 13
@@ -95,8 +97,8 @@ ok 15 - 动态签到口令要求正确且有效的六位码
   duration_ms: 0.609598
   type: 'test'
   ...
-# Subtest: V4 活动名称明确为信息与人工智能学院
-ok 16 - V4 活动名称明确为信息与人工智能学院
+# Subtest: V4 活动名称明确为校园晚会
+ok 16 - V4 活动名称明确为校园晚会
   ---
   duration_ms: 2.56739
   type: 'test'
